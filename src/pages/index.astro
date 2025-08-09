@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Card from '../components/Card.astro'
+import Carousel from '../components/Carousel.astro'
+const ads = [
+  { href: '#', image: '../public/Banners/1.png', alt: 'Promo 1' },
+  { href: '#', image: '../public/Banners/2.png', alt: 'Promo 2' },
+  { href: '#', image: '../public/Banners/3.png', alt: 'Promo 2' }
+  // …
+]
+---
+
+<Layout title="Inicio">
+
+  
+  <div class="-mx-6">
+    <Carousel ads={ads} interval={700} client:load />
+  </div>
+
+
+  <main  class="p-6">
+
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <Card
+      href="tazas"
+      subtitle="Tazas Personalizadas"
+      title="Tazas  que hablan por tí"
+      body="¿Café amargo? Solo si no lo tomas en una taaza que te representa. Diseña la tuya, regálala o presume tu mood en cada desayuno. Porque sí, el diseño importa hasta en la cocina."
+      imgSrc="../public/images/cards/tazas.png"
+      imgAlt="Imagen de tazas personalizadas"
+    />
+
+    <Card
+    href="playeras"
+    subtitle="Camisas Personalizadas"
+    title="Crea, viste, conquista"
+    body="No eres  una talla, eres una decalaración. Frases icónicas, arte único o ese diseño que solo vive en tu cabeza. Conviértelo en tu outfit favorito. "
+    imgSrc="../public/images/cards/playeras.png"
+    imgAlt="imagen de camisas personalizadas"
+  />
+  <Card
+  href="gorras"
+  subtitle="Gorras Personalizadas"
+  title="Cubre tu cabeza con actitud"
+  body="Desde la calle hasta el evento, una gorra bien pensada no solo protege: te presenta. Diseños nítidos, estilo a tu medida y cero básico. Que se note quién manda."
+  imgSrc="../public/images/cards/gorras.png"
+  imgAlt="Imagen de gorras personalizadas"
+/>
+ <Card
+  href="termos"
+  subtitle="Termos & Botellas personalizadas"
+  title="Hidratación con identidad"
+  body="Mantén la temperatura... y el estilo. Termos y botellas que no solo conservan tu bebida, también tu escencia. Personalízalos y haz que cada sorbo diga algo de tí."
+  imgSrc="../public/images/cards/termos.png"
+  imgAlt="Imagen de termos y botellas"
+/>
+<Card
+  href="accesorios"
+  subtitle="Llaveros & Accesorios"
+  title="El detalle hace la diferencia"
+  body="No subestimes un buen llavero: Puede llevar tu nombre, una frase que te define o ese guiño que solo tú entiendes. Regala uno y quedarás grabado."
+  imgSrc="../public/images/cards/accesorios.png"
+  imgAlt="Imagen de llaveros y accesorios"
+/>
+<Card
+  href="packs"
+  subtitle="Packs para Eventos"
+  title="Tus eventos con sello propio"
+  body="No más recuerdos genéricos. Arma tu pack perfecto: tazas, camisas, botellas y más, todo con tu toque personal. Ideal para bodas y empresas o fiestas únicas."
+  imgSrc="../public/images/cards/packs.png"
+  imgAlt="Imagen de packs para eventos"
+/>
+    </div>
+  </main>
+</Layout>

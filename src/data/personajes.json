@@ -1,0 +1,73 @@
+[
+  {
+    "nombre": "Adán",
+    "slug": "adan",
+    "año_nac": 0,
+    "edad": 930,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#1E90FF",
+    "asesinado": null
+  },
+  {
+    "nombre": "Eva",
+    "slug": "eva",
+    "año_nac": 0,
+    "edad": 920,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#DA70D6",
+    "asesinado": null
+  },
+  {
+    "nombre": "Caín",
+    "slug": "cain",
+    "año_nac": 130,
+    "edad": 730,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#00BFFF",
+    "asesinado": null
+  },
+  {
+    "nombre": "Abel",
+    "slug": "abel",
+    "año_nac": 131,
+    "edad": 72,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#00BFFF",
+    "asesinado": "Caín"
+  },
+  {
+    "nombre": "Set",
+    "slug": "set",
+    "año_nac": 130,
+    "edad": 912,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#00BFFF",
+    "asesinado": null
+  },
+  {
+    "nombre": "Enoc",
+    "slug": "enoc",
+    "año_nac": 622,
+    "edad": 365,
+    "conocido_nac": true,
+    "conocido_muerte": false,
+    "color": "#FDB833",
+    "asesinado": null
+  },
+  {
+    "nombre": "Noé",
+    "slug": "noe",
+    "año_nac": 1056,
+    "edad": 950,
+    "conocido_nac": true,
+    "conocido_muerte": true,
+    "color": "#228B22",
+    "asesinado": null
+  }
+]
+
