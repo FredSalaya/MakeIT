@@ -7,9 +7,36 @@ import Carousel from '../components/Carousel.astro'
 
 <Layout title="Tazas Personalizadas">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-      <Product  />
-      <Product />
-      <Product />
+      <Product 
+        nombre="Taza Clásica"
+        color="Blanco"
+        descripcion="Taza de cerámica personalizada"
+        precio={120}
+        imagen="/images/taza-clasica.jpg"
+        stock={10}
+        categoria="Tazas"
+        id={1}
+      />
+      <Product 
+        nombre="Taza Mágica"
+        color="Negro"
+        descripcion="Taza que cambia de color con calor"
+        precio={150}
+        imagen="/images/taza-magica.jpg"
+        stock={5}
+        categoria="Tazas"
+        id={2}
+      />
+      <Product 
+        nombre="Taza Vintage"
+        color="Azul"
+        descripcion="Taza estilo vintage personalizada"
+        precio={130}
+        imagen="/images/taza-vintage.jpg"
+        stock={8}
+        categoria="Tazas"
+        id={3}
+      />
     </div>
 </Layout>
          
